@@ -5,11 +5,12 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="src/styles/main.css">
     <title>Document</title>
 </head>
 <body>
-<div>
-    <h3>
+<div class="product-card">
+    <h3 class="product-card__title">
         Интернет магазин
     </h3>
 
@@ -20,8 +21,11 @@
         Whey - сывороточный протеин
     </h1>
     <div>
-        <img src="src/images/2123.webp"
-             style="width: 400px; display: block;">
+        <div class="product-card__image">
+            <img src="src/images/2123.webp"
+                 alt="product-image"/>
+        </div>
+
 
         <div style="margin-top: 10px;">
     <span style="color: gray;">
@@ -30,32 +34,36 @@
             <span style="text-decoration: line-through; color: gray;">
       1990 NOK
     </span>
+            <div>
+                <br>
 
-            <br>
-
-            <strong>
-                Новая цена: 990 NOK
-            </strong>
+                <strong>
+                    Новая цена: 990 NOK
+                </strong>
+            </div>
+            <p>
+                Протеиновый порошок Optimum Nutrition 100% Whey Gold Standard — самый продаваемый протеиновый порошок в
+                мире.
+                Это неудивительно, учитывая его высокое качество и широкий выбор отличных вкусов. Белок в этом продукте
+                получен
+                исключительно из сыворотки.
+            </p>
+            <ul>
+                <li>
+                    Быстро усваивается организмом
+                </li>
+                <li>
+                    Легко смешивается с любой жидкостью на ваш выбор
+                </li>
+                <li>
+                    Способствует наращиванию мышечной массы
+                </li>
+            </ul>
+            <button>
+                Купить
+            </button>
         </div>
-    <p>
-        Протеиновый порошок Optimum Nutrition 100% Whey Gold Standard — самый продаваемый протеиновый порошок в мире.
-        Это неудивительно, учитывая его высокое качество и широкий выбор отличных вкусов. Белок в этом продукте получен
-        исключительно из сыворотки.
-    </p>
-    <ul>
-        <li>
-            Быстро усваивается организмом
-        </li>
-        <li>
-            Легко смешивается с любой жидкостью на ваш выбор
-        </li>
-        <li>
-            Способствует наращиванию мышечной массы
-        </li>
-    </ul>
-    <button>
-        Купить
-    </button>
+    </div>
 </div>
 </body>
 </html>

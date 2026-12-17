@@ -1,0 +1,25 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+}
+
+
+.product-card {
+    background-color: beige;
+}
+
+.product-card__title {
+    font-size: 13px;
+    color: red;
+}
+
+.product-card__image {
+    width: 250px;
+    height: 250px;
+}
