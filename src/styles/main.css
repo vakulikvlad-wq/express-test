@@ -1,4 +1,56 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Noto Mono";
+}
 
 
+.product-card__image {
+    width: 250px;
+    margin-bottom: 40px;
+}
+
+.product-card__image img {
+    width: 100%;
+    display: block;
+}
+
+.product-card__title {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.product-card__about {
+    font-size: 20px;
+    font-weight: 600;
+    color: #494cfa;
+    margin-bottom: 20px;
+}
+
+.product-card__price {
+    font-size: 25px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 20px;
+}
 
 
+.product-card__info {
+    color: #9f9f9f;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.product-card__buttons-info {
+    display: flex;
+    gap: 7px;
+}
+
+
+.product-card__button-info {
+    padding: 15px 25px;
+    background-color: transparent;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
